@@ -1,0 +1,9 @@
+Starting Server... 
+go version go1.25.5 windows/amd64
+2025/12/23 19:47:05 Starting Connect 4 Server...
+2025/12/23 19:47:05 Connected to Postgres
+2025/12/23 19:47:05 Server processing...
+2025/12/23 19:47:05 Server started on :8082
+2025/12/23 19:47:05 ListenAndServe: listen tcp :8082: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+exit status 1
+Server Exited with 1 
